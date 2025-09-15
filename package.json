@@ -1,0 +1,19 @@
+{
+  "name": "toy-story",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon server.js"
+  },
+  "keywords": ["API", "CRUD", "Toy-Story"],
+  "author": "Maria Clara",
+  "license": "MIT",
+  "description": "Atividade de API sobre Toy-Story",
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}
